@@ -1,6 +1,6 @@
 # Eğitim Kurumu Kayıt ve Yönetim Sistemi (Java Swing & MySQL)
 
-**Java Swing**, **JDBC** ve **MySQL** kullanılarak geliştirilmiş masaüstü kursiyer kayıt ve yönetim uygulamasıdır. Yönetici kimlik doğrulaması sonrası kursiyer kayıtları üzerinde CRUD (ekleme, listeleme, güncelleme, silme) ve arama/filtreleme işlemleri sunar. *(Temel ders/örnek uygulama altyapısı üzerine düzenlenip geliştirilmiştir.)*
+**Java Swing**, **JDBC** ve **MySQL** kullanılarak geliştirilmiş masaüstü eğitim kurumu kayıt ve yönetim uygulamasıdır. Yönetici kimlik doğrulaması sonrası kursiyer kayıtları üzerinde CRUD (ekleme, listeleme, güncelleme, silme) ve arama/filtreleme işlemleri sunar. *(Akademik Temel ders/örnek uygulama altyapısı üzerine düzenlenip geliştirilmiştir.)*
 
 Veritabani: XAMPP / MySQL (Port: 3306)
 Ornek admin girisi (yerel test): admin / admin123
