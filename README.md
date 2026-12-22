@@ -2,7 +2,8 @@
 
 **Java Swing**, **JDBC** ve **MySQL** kullanılarak geliştirilmiş masaüstü kursiyer kayıt ve yönetim uygulamasıdır. Yönetici kimlik doğrulaması sonrası kursiyer kayıtları üzerinde CRUD (ekleme, listeleme, güncelleme, silme) ve arama/filtreleme işlemleri sunar. *(Temel ders/örnek uygulama altyapısı üzerine düzenlenip geliştirilmiştir.)*
 
-Giriş: XAMPP, PORT:3306 | kadi: admin, sifre: admin123
+Veritabani: XAMPP / MySQL (Port: 3306)
+Ornek admin girisi (yerel test): admin / admin123
 
 ## Kullanılan Teknolojiler ve Kütüphaneler
 
